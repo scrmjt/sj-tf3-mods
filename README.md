@@ -40,5 +40,6 @@ You are credited in the mod's patch notes.
 
 ## Licence
 
-The translations and everything else in this repository: [CC0 1.0](LICENSE), free for anyone to use. The mods' source code is not
-here and not under this licence.
+The mods themselves (code, pictures, texts) are not here, and all rights in them are reserved: use them in your games, videos and
+streams, but please don't re-upload their files or reuse their code in other mods without asking. The translations and everything
+else in this repository: [CC BY-NC 4.0](LICENSE), free to share and adapt for non-commercial use with credit. Details: [LICENSE](LICENSE).

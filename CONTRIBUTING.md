@@ -21,8 +21,9 @@ Use the **Translation** issue form: language, mod, the current text, your better
 
 ## Licence
 
-Everything in this repository is under [CC0 1.0](LICENSE) (public domain): anyone may use the translations for anything. By
-opening a pull request you agree that your contribution is under CC0 1.0 too. You are still credited in the mod's patch notes.
+Everything in this repository is under [CC BY-NC 4.0](LICENSE): anyone may share and adapt the translations for non-commercial use,
+with credit. By opening a pull request you agree that your contribution is under CC BY-NC 4.0 too, and that ScramJet may also use it
+in the SJ mods and their pages under any licence chosen for the mods. You keep your copyright and are credited in the mod's patch notes.
 
 ## Everyone
 
