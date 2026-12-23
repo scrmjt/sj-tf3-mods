@@ -1,181 +1,438 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SJ Mods for Transport Fever 3 — Feature Showcase &amp; Playbooks</title>
-  <meta name="description" content="Explore ScramJet's 15 native-feel UI mods for Transport Fever 3: interactive gameplay playbooks, cross-mod combinations, full feature search, and annotated screenshots.">
-  <link rel="stylesheet" href="assets/style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SJ Mods for Transport Fever 3</title>
+<meta name="description" content="Clearer windows and map overlays. Each mod works alone. Together they show what a factory lacks, what a town wants and what a line earns, in the windows you already have open.">
+<link rel="icon" href="assets/icon.svg">
+<link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav-inner">
-      <a class="brand" href="#top">
-        <span class="sj-mark">SJ</span>
-        <span>
-          <strong>SJ Mods</strong>
-          <small>Transport Fever 3</small>
-        </span>
-      </a>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="#playbooks">Playbooks</a>
-        <a href="#synergies">Better Together</a>
-        <a href="#mods">All 15 Mods</a>
-        <a class="nav-cta" href="https://mod.io/g/transportfever3/c/sj-tf3-tweaks" target="_blank" rel="noopener">Get Collection ↗</a>
-        <button id="theme-toggle" class="icon-btn" type="button" title="Toggle light/dark theme" aria-label="Toggle theme">☀</button>
-      </nav>
-    </div>
-  </header>
-
-  <main id="top">
-    <section class="hero">
-      <div class="container hero-inner">
-        <div class="hero-copy">
-          <div class="eyebrow">15 Live Mods · PC &amp; Console · 13 Languages</div>
-          <h1>Native-feel UI upgrades that click together as one suite.</h1>
-          <p class="lead">
-            Every SJ mod works cleanly on its own and is safe to add or remove anytime. Together, they remove window-hopping, clarify supply chains, tame late-game clutter, and keep your Transport Fever 3 saves fast.
-          </p>
-          <div class="hero-actions">
-            <a class="btn primary" href="https://mod.io/g/transportfever3/c/sj-tf3-tweaks" target="_blank" rel="noopener">Browse SJ Collection on mod.io ↗</a>
-            <a class="btn" href="#playbooks">Explore Gameplay Playbooks</a>
-            <a class="btn ghost" href="https://github.com/scrmjt/sj-tf3-mods/issues" target="_blank" rel="noopener">Report Bug / Request Feature</a>
-          </div>
-        </div>
-        <div class="hero-stats" id="hero-stats"></div>
-      </div>
-    </section>
-
-    <section id="playbooks" class="section">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <h2>Gameplay Playbooks — Real Scenarios &amp; Cross-Mod Combos</h2>
-            <p>Pick a common Transport Fever 3 situation and step through full-frame screenshots showing which features solve it and why they work better together.</p>
-          </div>
-        </div>
-
-        <div id="scenario-tabs" class="scenario-tabs" role="tablist" aria-label="Gameplay scenarios"></div>
-
-        <div class="playbook-card">
-          <div class="pb-header">
-            <div>
-              <span id="pb-badge" class="badge"></span>
-              <h3 id="pb-title"></h3>
-              <p id="pb-pitch"></p>
-            </div>
-            <div id="pb-combo" class="combo-chips"></div>
-          </div>
-
-          <div class="pb-stage">
-            <figure class="pb-figure">
-              <div class="pb-img-wrap" id="pb-img-wrap" title="Click to view full-screen">
-                <img id="pb-img" src="" alt="" loading="eager">
-                <span id="pb-mod-pill" class="img-pill"></span>
-                <span class="zoom-pill">🔍 Full screen</span>
-              </div>
-              <div class="pb-controls">
-                <button id="pb-prev" class="btn small" type="button">← Previous</button>
-                <span id="pb-counter" class="counter"></span>
-                <button id="pb-next" class="btn small" type="button">Next →</button>
-              </div>
-            </figure>
-
-            <div class="pb-details">
-              <div class="detail-top">
-                <div id="pb-kicker" class="kicker"></div>
-                <h4 id="pb-step-title"></h4>
-                <p id="pb-caption" class="caption-text"></p>
-              </div>
-              <div class="callout useful">
-                <strong>Where this is useful</strong>
-                <p id="pb-useful"></p>
-              </div>
-              <div class="callout tip">
-                <strong>Pro tip</strong>
-                <p id="pb-tip"></p>
-              </div>
-              <div class="detail-footer">
-                <button id="pb-open-mod" class="btn small" type="button">View all features of this mod →</button>
-              </div>
-            </div>
-          </div>
-
-          <div id="pb-timeline" class="pb-timeline" role="tablist" aria-label="Scenario steps"></div>
-        </div>
-      </div>
-    </section>
-
-    <section id="synergies" class="section alt-bg">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <h2>Better Together — Signature Combinations</h2>
-            <p>Each SJ mod is designed to detect and enhance the others automatically, with zero duplicate clutter.</p>
-          </div>
-        </div>
-        <div id="synergy-grid" class="synergy-grid"></div>
-      </div>
-    </section>
-
-    <section id="mods" class="section">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <h2>All 15 Live Mods &amp; Full Feature Explorer</h2>
-            <p>Filter by area or search across every single feature (try <code>depot</code>, <code>worker</code>, <code>snooze</code>, <code>fold</code>, <code>running cost</code>, or <code>preset</code>).</p>
-          </div>
-          <div class="search-wrap">
-            <input id="feature-search" type="search" placeholder="Search 140+ features across all mods…" aria-label="Search features">
-            <span id="search-count" class="search-count"></span>
-          </div>
-        </div>
-
-        <div id="cat-filters" class="cat-filters"></div>
-
-        <div id="mod-drawer" class="mod-drawer" aria-live="polite"></div>
-
-        <div id="mod-grid" class="mod-grid"></div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>
-        <strong>SJ Mods for Transport Fever 3</strong> by ScramJet · Safe to add or remove anytime · 13 languages
-      </div>
-      <div class="footer-links">
-        <a href="https://mod.io/g/transportfever3/c/sj-tf3-tweaks" target="_blank" rel="noopener">mod.io Collection</a>
-        <a href="https://github.com/scrmjt/sj-tf3-mods" target="_blank" rel="noopener">GitHub Repo</a>
-        <a href="https://github.com/scrmjt/sj-tf3-mods/issues" target="_blank" rel="noopener">Bug Reports &amp; Ideas</a>
-        <a href="https://github.com/scrmjt/sj-tf3-mods/tree/main/translations" target="_blank" rel="noopener">Help Translate</a>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Full-screen Lightbox -->
-  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Screenshot viewer">
-    <div class="lb-backdrop" id="lb-backdrop"></div>
-    <div class="lb-content">
-      <button id="lb-close" class="lb-close" type="button" aria-label="Close">×</button>
-      <div class="lb-img-stage">
-        <button id="lb-prev" class="lb-arrow left" type="button" aria-label="Previous screenshot">‹</button>
-        <img id="lb-img" src="" alt="">
-        <button id="lb-next" class="lb-arrow right" type="button" aria-label="Next screenshot">›</button>
-      </div>
-      <div class="lb-caption">
-        <div class="lb-meta">
-          <span id="lb-badge" class="badge"></span>
-          <span id="lb-index" class="counter"></span>
-        </div>
-        <h4 id="lb-title"></h4>
-        <p id="lb-text"></p>
-        <p id="lb-useful" class="lb-useful"></p>
-      </div>
-    </div>
-  </div>
-
-  <script src="assets/app.js"></script>
+<header class="top">
+<a class="home" href="index.html">SJ Mods</a>
+<nav><a href="index.html#scenarios">Scenarios</a><a href="index.html#mods">Mods</a><a href="https://mod.io/g/transportfever3/c/sj-tf3-tweaks">mod.io</a></nav>
+</header>
+<main>
+<section class="hero">
+<h1>SJ Mods for Transport Fever 3</h1>
+<p>Clearer windows and map overlays. Each mod works alone. Together they show what a factory lacks, what a town wants and what a line earns, in the windows you already have open.</p>
+<p><a class="button" href="https://mod.io/g/transportfever3/c/sj-tf3-tweaks">Get Them on mod.io</a></p>
+<figure><a class="shot" href="img/scramjet_warehouse_ui/network_stats_crop.webp"><img src="img/scramjet_warehouse_ui/network_stats_crop.webp" width="1920" height="1144" alt="SJ Warehouse UI: blue arrows bring cargo in, red arrows take it out."></a><figcaption>SJ Warehouse UI: blue arrows bring cargo in, red arrows take it out.</figcaption></figure>
+</section>
+<nav class="contents" id="scenarios" aria-label="Scenarios">
+<h2>What Do You Want to Do?</h2>
+<ol>
+<li><a href="#feed-a-factory">Feed a Factory</a></li>
+<li><a href="#supply-a-town">Supply a Town</a></li>
+<li><a href="#move-passengers">Move a City&#x27;s Passengers</a></li>
+<li><a href="#run-a-warehouse">Keep a Warehouse Moving</a></li>
+<li><a href="#replace-a-fleet">Replace an Old Fleet</a></li>
+<li><a href="#find-the-slowdown">Find Out Why a Line Is Slow</a></li>
+<li><a href="#hundred-lines">Keep 100 Lines in Order</a></li>
+<li><a href="#quiet-screen">Quiet the Screen</a></li>
+<li><a href="#slow-worldwide-game">Start a Slow, Worldwide Game</a></li>
+<li><a href="#sort-out-mods">Sort Out Your Mods</a></li>
+</ol>
+</nav>
+<section class="scenario" id="feed-a-factory">
+<header><h2>Feed a Factory</h2>
+<p>An industry runs at the pace of the cargo it is short of. Find that cargo, find who makes it, then size a line to bring it.</p></header>
+<figure class="crop">
+<div class="shots"><a class="shot" href="img/scramjet_industry_window/slide1.webp"><img src="img/scramjet_industry_window/slide1.webp" width="448" height="726" alt="Production Card" loading="lazy"></a></div>
+<figcaption>
+<h3>Production Card</h3>
+<p>The heading names what holds this farm back: 40 grain. The dark parts of each bar are what that grain, more fields or a boost would add.</p>
+<p class="from"><a href="mods/industry-ui.html">SJ Industry UI</a></p>
+</figcaption>
+</figure>
+<figure class="crop">
+<div class="shots"><a class="shot" href="img/scramjet_industry_window/slide3.webp"><img src="img/scramjet_industry_window/slide3.webp" width="936" height="817" alt="Suppliers and Consumers" loading="lazy"></a></div>
+<figcaption>
+<h3>Suppliers and Consumers</h3>
+<p>Click the cargo&#x27;s icon to list the industries that make it, with the distance to each and its output.</p>
+<p class="from"><a href="mods/industry-ui.html">SJ Industry UI</a></p>
+</figcaption>
+</figure>
+<figure class="crop">
+<div class="shots"><a class="shot" href="img/scramjet_line_view/industry_output.webp"><img src="img/scramjet_line_view/industry_output.webp" width="764" height="183" alt="Waiting Cargo and Industry Output" loading="lazy"></a><a class="shot" href="img/scramjet_line_view/industry_output_hover.webp"><img src="img/scramjet_line_view/industry_output_hover.webp" width="744" height="133" alt="Waiting Cargo and Industry Output" loading="lazy"></a></div>
+<figcaption>
+<h3>Waiting Cargo and Industry Output</h3>
+<p>In the Lines window, each stop shows what waits there and what its industries made in the last 12 months. Compare that with the line&#x27;s Rate before you buy more vehicles.</p>
+<p class="from"><a href="mods/line-manager-ui.html">SJ Line Manager UI</a></p>
+</figcaption>
+</figure>
+<figure class="wide">
+<div class="shots"><a class="shot" href="img/scramjet_industry_window/slide4.webp"><img src="img/scramjet_industry_window/slide4.webp" width="1568" height="792" alt="Cargo Flow" loading="lazy"></a></div>
+<figcaption>
+<h3>Cargo Flow</h3>
+<p>Once the lines run, the map shows where last year&#x27;s cargo came from. A wider band delivered more.</p>
+<p class="from"><a href="mods/industry-ui.html">SJ Industry UI</a></p>
+</figcaption>
+</figure>
+</section>
+<section class="scenario" id="supply-a-town">
+<header><h2>Supply a Town</h2>
+<p>Start from what the town is short of, work back to a supplier, and place the station where it reaches the right buildings.</p></header>
+<figure class="wide">
+<div class="shots"><a class="shot" href="img/scramjet_town_ui/1_cargo_overlay.webp"><img src="img/scramjet_town_ui/1_cargo_overlay.webp" width="1920" height="1080" alt="Cargo Overlay" loading="lazy"></a></div>
+<figcaption>
+<h3>Cargo Overlay</h3>
+<p>Supplies shows what arrives and what the town wants. Fish is at 621 of 988 here, and each ribbon on the map is one supplier.</p>
+<p class="from"><a href="mods/town-ui.html">SJ Town UI</a></p>
+</figcaption>
+</figure>
+<figure class="wide">
+<div class="shots"><a class="shot" href="img/scramjet_town_ui/4_suppliers_pick.webp"><img src="img/scramjet_town_ui/4_suppliers_pick.webp" width="1920" height="1080" alt="Cargo Picks" loading="lazy"></a></div>
+<figcaption>
+<h3>Cargo Picks</h3>
+<p>Click the fish icon and only the fishing grounds stay on the map. The table says how far each one is and what it makes, out of the most it can.</p>
+<p class="from"><a href="mods/town-ui.html">SJ Town UI</a></p>
+</figcaption>
+</figure>
+<figure class="wide">
+<div class="shots"><a class="shot" href="img/scramjet_cargo_heatmap/v32_building_fish.webp"><img src="img/scramjet_cargo_heatmap/v32_building_fish.webp" width="1080" height="608" alt="Catchment While Building" loading="lazy"></a></div>
+<figcaption>
+<h3>Catchment While Building</h3>
+<p>While you place the station, the buildings it reaches turn green. The number under the cost is what they need per year.</p>
+<p class="from"><a href="mods/overlays.html">SJ Overlays</a></p>
+</figcaption>
+</figure>
+<figure class="crop">
+<div class="shots"><a class="shot" href="img/scramjet_ui_tweaks/slide1.webp"><img src="img/scramjet_ui_tweaks/slide1.webp" width="560" height="705" alt="Consumption Card" loading="lazy"></a></div>
+<figcaption>
+<h3>Consumption Card</h3>
+<p>Later, the station&#x27;s Consumption card shows how much of that need it covers, cargo by cargo.</p>
+<p class="from"><a href="mods/station-ui.html">SJ Station UI</a></p>
+</figcaption>
+</figure>
+</section>
+<section class="scenario" id="move-passengers">
+<header><h2>Move a City&#x27;s Passengers</h2>
+<p>See where people want to go, cover the streets they live on, then check which part of the line is full.</p></header>
+<figure class="wide">
+<div class="shots"><a class="shot" href="img/scramjet_town_ui/2_passenger_overlay.webp"><img src="img/scramjet_town_ui/2_passenger_overlay.webp" width="1920" height="1080" alt="Passenger Overlay" loading="lazy"></a></div>
+<figcaption>
+<h3>Passenger Overlay</h3>
+<p>Each band leads to a place where residents shop or work. On a pale band, few of them ride your lines.</p>
+<p class="from"><a href="mods/town-ui.html">SJ Town UI</a></p>
+</figcaption>
+</figure>
+<figure class="wide">
+<div class="shots"><a class="shot" href="img/scramjet_cargo_heatmap/v41_fill.webp"><img src="img/scramjet_cargo_heatmap/v41_fill.webp" width="1150" height="619" alt="Filled Catchment Areas" loading="lazy"></a></div>
+<figcaption>
+<h3>Filled Catchment Areas</h3>
+<p>Filled and merged catchment areas leave the uncovered streets bare.</p>
+<p class="from"><a href="mods/overlays.html">SJ Overlays</a></p>
+</figcaption>
+</figure>
+<figure class="wide">
+<div class="shots"><a class="shot" href="img/scramjet_line_view/route_map_wow28.webp"><img src="img/scramjet_line_view/route_map_wow28.webp" width="1654" height="854" alt="The Line on the Map" loading="lazy"></a></div>
+<figcaption>
+<h3>The Line on the Map</h3>
+<p>Open a line and each leg gets a band as wide as its load. The wide legs are where an extra vehicle helps.</p>
+<p class="from"><a href="mods/line-manager-ui.html">SJ Line Manager UI</a></p>
+</figcaption>
+</figure>
+<figure class="crop">
+<div class="shots"><a class="shot" href="img/scramjet_line_view/split_bars_off.webp"><img src="img/scramjet_line_view/split_bars_off.webp" width="845" height="330" alt="Split Bars By Boarding" loading="lazy"></a><a class="shot" href="img/scramjet_line_view/split_bars_on.webp"><img src="img/scramjet_line_view/split_bars_on.webp" width="845" height="330" alt="Split Bars By Boarding" loading="lazy"></a></div>
+<figcaption>
+<h3>Split Bars By Boarding</h3>
+<p>Split Bars By Boarding shows whether a full leg fills up at this stop or arrived full. Turn it on in the line window, under Route Overlay.</p>
+<p class="from"><a href="mods/line-manager-ui.html">SJ Line Manager UI</a></p>
+</figcaption>
+</figure>
+<figure class="wide">
+<div class="shots"><a class="shot" href="img/scramjet_cargo_heatmap/v40_pax.webp"><img src="img/scramjet_cargo_heatmap/v40_pax.webp" width="1920" height="950" alt="Passengers" loading="lazy"></a></div>
+<figcaption>
+<h3>Passengers</h3>
+<p>For the whole city at once, pick a town in the Legend and color its buildings by how many people travel there.</p>
+<p class="from"><a href="mods/overlays.html">SJ Overlays</a></p>
+</figcaption>
+</figure>
+</section>
+<section class="scenario" id="run-a-warehouse">
+<header><h2>Keep a Warehouse Moving</h2>
+<p>Check what comes in, what leaves and what sits still, then fix the terminal that slows it down.</p></header>
+<figure class="wide">
+<div class="shots"><a class="shot" href="img/scramjet_warehouse_ui/network_stats.webp"><img src="img/scramjet_warehouse_ui/network_stats.webp" width="1920" height="1080" alt="Cargo Icons on the Arrows" loading="lazy"></a></div>
+<figcaption>
+<h3>Cargo Icons on the Arrows</h3>
+<p>Turn on both flows to see every stop that supplies the warehouse and every stop it feeds. The icons on the arrows name the cargo.</p>
+<p class="from"><a href="mods/warehouse-ui.html">SJ Warehouse UI</a></p>
+</figcaption>
+</figure>
+<figure class="crop">
+<div class="shots"><a class="shot" href="img/scramjet_warehouse_ui/stocks_buttons.webp"><img src="img/scramjet_warehouse_ui/stocks_buttons.webp" width="645" height="378" alt="Empty Filtered Cargo" loading="lazy"></a></div>
+<figcaption>
+<h3>Empty Filtered Cargo</h3>
+<p>A stock you set up but never filled shows as 0/2,500, so a missing delivery stands out.</p>
+<p class="from"><a href="mods/warehouse-ui.html">SJ Warehouse UI</a></p>
+</figcaption>
+</figure>
+<figure class="crop">
+<div class="shots"><a class="shot" href="img/scramjet_ui_tweaks/slide2a.webp"><img src="img/scramjet_ui_tweaks/slide2a.webp" width="442" height="244" alt="Graph Filter" loading="lazy"></a><a class="shot" href="img/scramjet_ui_tweaks/slide2b.webp"><img src="img/scramjet_ui_tweaks/slide2b.webp" width="442" height="276" alt="Graph Filter" loading="lazy"></a></div>
+<figcaption>
+<h3>Graph Filter</h3>
+<p>At a station, filter the graph to one cargo to see when more left than arrived.</p>
+<p class="from"><a href="mods/station-ui.html">SJ Station UI</a></p>
+</figcaption>
+</figure>
+<figure class="crop">
+<div class="shots"><a class="shot" href="img/scramjet_line_view/terminal_quick_select.webp"><img src="img/scramjet_line_view/terminal_quick_select.webp" width="742" height="254" alt="Terminal Quick Select" loading="lazy"></a></div>
+<figcaption>
+<h3>Terminal Quick Select</h3>
+<p>All Optimal picks the terminals with the best bonus for the line&#x27;s cargo. A penalty shows in red.</p>
+<p class="from"><a href="mods/line-manager-ui.html">SJ Line Manager UI</a></p>
+</figcaption>
+</figure>
+</section>
+<section class="scenario" id="replace-a-fleet">
+<header><h2>Replace an Old Fleet</h2>
+<p>Find the lines that lose money, compare models without leaving the window, and see the new costs before you pay.</p></header>
+<figure class="wide">
+<div class="shots"><a class="shot" href="img/scramjet_statistics_ui/3_1_losing_money.webp"><img src="img/scramjet_statistics_ui/3_1_losing_money.webp" width="1817" height="1022" alt="Losing Money" loading="lazy"></a></div>
+<figcaption>
+<h3>Losing Money</h3>
+<p>Losing Money cuts the Lines tab down to the ones that need attention. The map stays in view beside it.</p>
+<p class="from"><a href="mods/statistics-ui.html">SJ Statistics UI</a></p>
+</figcaption>
+</figure>
+<figure class="crop">
+<div class="shots"><a class="shot" href="img/scramjet_vehicle_window/quick_replace_window.webp"><img src="img/scramjet_vehicle_window/quick_replace_window.webp" width="726" height="912" alt="Quick Replace" loading="lazy"></a></div>
+<figcaption>
+<h3>Quick Replace</h3>
+<p>Quick Replace compares similar models with yours, line Rate and running costs included. Turn it on in SJ Options.</p>
+<p class="from"><a href="mods/vehicle-ui.html">SJ Vehicle UI</a></p>
+</figcaption>
+</figure>
+<figure class="wide">
+<div class="shots"><a class="shot" href="img/scramjet_vehicle_window/store_changes.webp"><img src="img/scramjet_vehicle_window/store_changes.webp" width="1120" height="160" alt="Changes in the Vehicle Store" loading="lazy"></a></div>
+<figcaption>
+<h3>Changes in the Vehicle Store</h3>
+<p>In the store, the changes sit next to each number. This wagon adds 22 seats and $228,561 a year.</p>
+<p class="from"><a href="mods/vehicle-ui.html">SJ Vehicle UI</a></p>
+</figcaption>
+</figure>
+<figure class="crop">
+<div class="shots"><a class="shot" href="img/scramjet_line_view/row_buttons_lines.webp"><img src="img/scramjet_line_view/row_buttons_lines.webp" width="718" height="231" alt="Vehicle Buttons" loading="lazy"></a><a class="shot" href="img/scramjet_line_view/line_window_rows_default.webp"><img src="img/scramjet_line_view/line_window_rows_default.webp" width="416" height="115" alt="Vehicle Buttons" loading="lazy"></a><a class="shot" href="img/scramjet_line_view/line_window_rows_all.webp"><img src="img/scramjet_line_view/line_window_rows_all.webp" width="416" height="142" alt="Vehicle Buttons" loading="lazy"></a></div>
+<figcaption>
+<h3>Vehicle Buttons</h3>
+<p>Duplicate, Replace and Sell are on every vehicle&#x27;s row, next to what it earns.</p>
+<p class="from"><a href="mods/line-manager-ui.html">SJ Line Manager UI</a></p>
+</figcaption>
+</figure>
+<figure class="wide">
+<div class="shots"><a class="shot" href="img/scramjet_vehicle_window/clone_hover.webp"><img src="img/scramjet_vehicle_window/clone_hover.webp" width="1080" height="500" alt="Price on the Clone Button" loading="lazy"></a></div>
+<figcaption>
+<h3>Price on the Clone Button</h3>
+<p>Before you clone a train, its tooltip says what it costs and how much Rate the line gains.</p>
+<p class="from"><a href="mods/vehicle-ui.html">SJ Vehicle UI</a></p>
+</figcaption>
+</figure>
+</section>
+<section class="scenario" id="find-the-slowdown">
+<header><h2>Find Out Why a Line Is Slow</h2>
+<p>A line slows down on a hill, at a terminal or with a worn vehicle. Here is where to look for each.</p></header>
+<figure class="crop">
+<div class="shots"><a class="shot" href="img/scramjet_vehicle_window/picture_details.webp"><img src="img/scramjet_vehicle_window/picture_details.webp" width="608" height="1310" alt="Details on the Picture" loading="lazy"></a></div>
+<figcaption>
+<h3>Details on the Picture</h3>
+<p>Speed turns yellow or red on the vehicle&#x27;s picture when a slope or wear holds it back. The tooltip says which.</p>
+<p class="from"><a href="mods/vehicle-ui.html">SJ Vehicle UI</a></p>
+</figcaption>
+</figure>
+<figure class="crop">
+<div class="shots"><a class="shot" href="img/scramjet_vehicle_window/countdown_loading.webp"><img src="img/scramjet_vehicle_window/countdown_loading.webp" width="602" height="366" alt="Departure Countdown" loading="lazy"></a><a class="shot" href="img/scramjet_vehicle_window/countdown_spacing.webp"><img src="img/scramjet_vehicle_window/countdown_spacing.webp" width="602" height="366" alt="Departure Countdown" loading="lazy"></a></div>
+<figcaption>
+<h3>Departure Countdown</h3>
+<p>At a stop, the countdown shows whether the vehicle is loading or keeping its distance from the one ahead.</p>
+<p class="from"><a href="mods/vehicle-ui.html">SJ Vehicle UI</a></p>
+</figcaption>
+</figure>
+<figure class="crop">
+<div class="shots"><a class="shot" href="img/scramjet_ui_tweaks/slide3a.webp"><img src="img/scramjet_ui_tweaks/slide3a.webp" width="560" height="569" alt="Line Rows and Folding" loading="lazy"></a><a class="shot" href="img/scramjet_ui_tweaks/slide3b.webp"><img src="img/scramjet_ui_tweaks/slide3b.webp" width="560" height="257" alt="Line Rows and Folding" loading="lazy"></a></div>
+<figcaption>
+<h3>Line Rows and Folding</h3>
+<p>Terminal Speeds puts the full-load time beside each terminal&#x27;s number, with the lines that use it below.</p>
+<p class="from"><a href="mods/station-ui.html">SJ Station UI</a></p>
+</figcaption>
+</figure>
+<figure class="wide">
+<div class="shots"><a class="shot" href="img/scramjet_industry_window/slide6.webp"><img src="img/scramjet_industry_window/slide6.webp" width="1135" height="644" alt="Worker Happiness and Rides" loading="lazy"></a></div>
+<figcaption>
+<h3>Worker Happiness and Rides</h3>
+<p>If an industry&#x27;s workers are unhappy, the map colors the lines they ride. Click one to open it.</p>
+<p class="from"><a href="mods/industry-ui.html">SJ Industry UI</a></p>
+</figcaption>
+</figure>
+</section>
+<section class="scenario" id="hundred-lines">
+<header><h2>Keep 100 Lines in Order</h2>
+<p>Group the list, file your own folders, and draw only the lines you are working on.</p></header>
+<figure class="crop">
+<div class="shots"><a class="shot" href="img/scramjet_line_view/groups_kind.webp"><img src="img/scramjet_line_view/groups_kind.webp" width="713" height="151" alt="Group Lines" loading="lazy"></a><a class="shot" href="img/scramjet_line_view/groups_cargo.webp"><img src="img/scramjet_line_view/groups_cargo.webp" width="713" height="169" alt="Group Lines" loading="lazy"></a></div>
+<figcaption>
+<h3>Group Lines</h3>
+<p>Group by kind, distance, cargo, town or profit. Each heading adds up its lines&#x27; vehicles and Balance.</p>
+<p class="from"><a href="mods/line-manager-ui.html">SJ Line Manager UI</a></p>
+</figcaption>
+</figure>
+<figure class="crop">
+<div class="shots"><a class="shot" href="img/scramjet_line_view/folders_list.webp"><img src="img/scramjet_line_view/folders_list.webp" width="713" height="170" alt="My Folders" loading="lazy"></a><a class="shot" href="img/scramjet_line_view/folders_menu.webp"><img src="img/scramjet_line_view/folders_menu.webp" width="718" height="345" alt="My Folders" loading="lazy"></a></div>
+<figcaption>
+<h3>My Folders</h3>
+<p>Folders hold the lines you think of together, whatever they carry.</p>
+<p class="from"><a href="mods/line-manager-ui.html">SJ Line Manager UI</a></p>
+</figcaption>
+</figure>
+<figure class="wide">
+<div class="shots"><a class="shot" href="img/scramjet_cargo_heatmap/v47_lines.webp"><img src="img/scramjet_cargo_heatmap/v47_lines.webp" width="1560" height="928" alt="Your Lines" loading="lazy"></a></div>
+<figcaption>
+<h3>Your Lines</h3>
+<p>In SJ Overlays, filter the same list and tick a few lines to draw only their routes and stations.</p>
+<p class="from"><a href="mods/overlays.html">SJ Overlays</a></p>
+</figcaption>
+</figure>
+<figure class="wide">
+<div class="shots"><a class="shot" href="img/scramjet_statistics_ui/5_1_lines_right_short.webp"><img src="img/scramjet_statistics_ui/5_1_lines_right_short.webp" width="1817" height="1022" alt="Lines Tab" loading="lazy"></a></div>
+<figcaption>
+<h3>Lines Tab</h3>
+<p>Statistics lists every line at the full height of the screen, with its cargo and vehicles.</p>
+<p class="from"><a href="mods/statistics-ui.html">SJ Statistics UI</a></p>
+</figcaption>
+</figure>
+</section>
+<section class="scenario" id="quiet-screen">
+<header><h2>Quiet the Screen</h2>
+<p>Keep the warnings you act on, hide the rest, and fold away the sections you never open.</p></header>
+<figure class="crop">
+<div class="shots"><a class="shot" href="img/scramjet_notifications/panel_subject.webp"><img src="img/scramjet_notifications/panel_subject.webp" width="585" height="589" alt="Tabs and Views" loading="lazy"></a></div>
+<figcaption>
+<h3>Tabs and Views</h3>
+<p>By Town puts a town&#x27;s problems together, so one visit deals with all of them.</p>
+<p class="from"><a href="mods/notifications.html">SJ Notifications</a></p>
+</figcaption>
+</figure>
+<figure class="crop">
+<div class="shots"><a class="shot" href="img/scramjet_notifications/menu_top.webp"><img src="img/scramjet_notifications/menu_top.webp" width="422" height="474" alt="Choose What Shows" loading="lazy"></a></div>
+<figcaption>
+<h3>Choose What Shows</h3>
+<p>Right-click an icon to hide its type, its town, or only this one for a year.</p>
+<p class="from"><a href="mods/notifications.html">SJ Notifications</a></p>
+</figcaption>
+</figure>
+<figure class="crop">
+<div class="shots"><a class="shot" href="img/scramjet_fold/panel_pair.webp"><img src="img/scramjet_fold/panel_pair.webp" width="704" height="945" alt="Construction Panels" loading="lazy"></a></div>
+<figcaption>
+<h3>Construction Panels</h3>
+<p>The track panel, open and folded. A folded group still says what is in it.</p>
+<p class="from"><a href="mods/foldable-sections.html">SJ Foldable Sections (Beta)</a></p>
+</figcaption>
+</figure>
+<figure class="wide">
+<div class="shots"><a class="shot" href="img/scramjet_vehicle_window/stacked_windows.webp"><img src="img/scramjet_vehicle_window/stacked_windows.webp" width="1860" height="1312" alt="Stacked Vehicle Windows" loading="lazy"></a></div>
+<figcaption>
+<h3>Stacked Vehicle Windows</h3>
+<p>Pinned vehicle windows stack down the right edge. Minimized, three fit in a column.</p>
+<p class="from"><a href="mods/vehicle-ui.html">SJ Vehicle UI</a></p>
+</figcaption>
+</figure>
+</section>
+<section class="scenario" id="slow-worldwide-game">
+<header><h2>Start a Slow, Worldwide Game</h2>
+<p>Stay in the age of steam for a whole weekend, on a map with town names from everywhere.</p></header>
+<figure class="crop">
+<div class="shots"><a class="shot" href="img/scramjet_calendar_speed/advanced_1h.webp"><img src="img/scramjet_calendar_speed/advanced_1h.webp" width="580" height="203" alt="Time per Year" loading="lazy"></a></div>
+<figcaption>
+<h3>Time per Year</h3>
+<p>Type how long a game year should take, or click a preset. Vehicles keep their speed.</p>
+<p class="from"><a href="mods/calendar-speed.html">SJ Calendar Speed</a></p>
+</figcaption>
+</figure>
+<figure class="crop">
+<div class="shots"><a class="shot" href="img/scramjet_calendar_speed/tooltip_1_512x.webp"><img src="img/scramjet_calendar_speed/tooltip_1_512x.webp" width="630" height="133" alt="Real Time per Game Year" loading="lazy"></a><a class="shot" href="img/scramjet_calendar_speed/tooltip_8x.webp"><img src="img/scramjet_calendar_speed/tooltip_8x.webp" width="630" height="133" alt="Real Time per Game Year" loading="lazy"></a></div>
+<figcaption>
+<h3>Real Time per Game Year</h3>
+<p>The slowest stop on the slider makes a year last 207 hours at game speed 1x.</p>
+<p class="from"><a href="mods/calendar-speed.html">SJ Calendar Speed</a></p>
+</figcaption>
+</figure>
+<figure class="crop">
+<div class="shots"><a class="shot" href="img/scramjet_world_town_names/map_towns.webp"><img src="img/scramjet_world_town_names/map_towns.webp" width="960" height="670" alt="Baghdad Next to Iwaki" loading="lazy"></a></div>
+<figcaption>
+<h3>Baghdad Next to Iwaki</h3>
+<p>World (Balanced) gives seven regions about the same number of towns.</p>
+<p class="from"><a href="mods/world-names.html">SJ World Names</a></p>
+</figcaption>
+</figure>
+<figure class="crop">
+<div class="shots"><a class="shot" href="img/scramjet_game_start/slide1.webp"><img src="img/scramjet_game_start/slide1.webp" width="960" height="600" alt="Auto Start" loading="lazy"></a></div>
+<figcaption>
+<h3>Auto Start</h3>
+<p>Your save opens by itself and paused, so you can look around before anything moves.</p>
+<p class="from"><a href="mods/game-start.html">SJ Game Start</a></p>
+</figcaption>
+</figure>
+</section>
+<section class="scenario" id="sort-out-mods">
+<header><h2>Sort Out Your Mods</h2>
+<p>Set the SJ mods up once, and find out which mod added what.</p></header>
+<figure class="crop">
+<div class="shots"><a class="shot" href="img/scramjet_mod_menu/slide1.webp"><img src="img/scramjet_mod_menu/slide1.webp" width="785" height="740" alt="Defaults and Presets" loading="lazy"></a></div>
+<figcaption>
+<h3>Defaults and Presets</h3>
+<p>Save your choices as defaults for every game, or as a preset with a code you can share.</p>
+<p class="from"><a href="mods/options.html">SJ Options</a></p>
+</figcaption>
+</figure>
+<figure class="crop">
+<div class="shots"><a class="shot" href="img/scramjet_which_mod/card_bus.webp"><img src="img/scramjet_which_mod/card_bus.webp" width="560" height="250" alt="Point at It" loading="lazy"></a></div>
+<figcaption>
+<h3>Point at It</h3>
+<p>Point at anything on the map to see the mod and the file it comes from.</p>
+<p class="from"><a href="mods/which-mod.html">SJ Which Mod (Beta)</a></p>
+</figcaption>
+</figure>
+<figure class="crop">
+<div class="shots"><a class="shot" href="img/scramjet_which_mod/window_tip.webp"><img src="img/scramjet_which_mod/window_tip.webp" width="478" height="314" alt="Windows Too" loading="lazy"></a></div>
+<figcaption>
+<h3>Windows Too</h3>
+<p>The same works for a button in a window.</p>
+<p class="from"><a href="mods/which-mod.html">SJ Which Mod (Beta)</a></p>
+</figcaption>
+</figure>
+<figure class="crop">
+<div class="shots"><a class="shot" href="img/scramjet_mod_menu/slide2.webp"><img src="img/scramjet_mod_menu/slide2.webp" width="780" height="282" alt="Mod Conflicts Page" loading="lazy"></a></div>
+<figcaption>
+<h3>Mod Conflicts Page</h3>
+<p>When another mod already does the same job, SJ steps back and says so here.</p>
+<p class="from"><a href="mods/options.html">SJ Options</a></p>
+</figcaption>
+</figure>
+</section>
+<section class="mods" id="mods">
+<h2>All 15 Mods</h2>
+<ul>
+<li><a href="mods/overlays.html">SJ Overlays</a><span>Cargo and passenger overlays for stations, buildings and routes, on any view and while you build.</span></li>
+<li><a href="mods/station-ui.html">SJ Station UI</a><span>Station windows show what the area consumes, what the station moves and what each line carries.</span></li>
+<li><a href="mods/line-manager-ui.html">SJ Line Manager UI</a><span>Group your lines, put them in folders, and see each stop&#x27;s waiting cargo, loads and industry output.</span></li>
+<li><a href="mods/calendar-speed.html">SJ Calendar Speed</a><span>Calendar speeds from 1/512x to 8x on the Calendar Speed slider, or any speed you type in.</span></li>
+<li><a href="mods/industry-ui.html">SJ Industry UI</a><span>See what an industry makes, what it could make, and what is holding it back.</span></li>
+<li><a href="mods/town-ui.html">SJ Town UI</a><span>Supplier distance and production, cargo picks, cargo ribbons, passenger bands, destination totals.</span></li>
+<li><a href="mods/warehouse-ui.html">SJ Warehouse UI</a><span>Empty stocks shown at 0, and arrows on the map for the warehouse&#x27;s cargo in and out.</span></li>
+<li><a href="mods/vehicle-ui.html">SJ Vehicle UI</a><span>Stacks and minimizes vehicle windows, adds Quick Replace and predicts a new line&#x27;s Rate.</span></li>
+<li><a href="mods/statistics-ui.html">SJ Statistics UI</a><span>Docks the Statistics windows at a side, adds filters and sorts every tab the same way.</span></li>
+<li><a href="mods/options.html">SJ Options</a><span>One menu for the options of all your SJ mods, across all games or per save.</span></li>
+<li><a href="mods/notifications.html">SJ Notifications</a><span>The game&#x27;s notifications as four counts in the bottom bar, each opening its own list.</span></li>
+<li><a href="mods/game-start.html">SJ Game Start</a><span>Start a loaded game without the Start Game button, start it paused, or both. Per save.</span></li>
+<li><a href="mods/foldable-sections.html">SJ Foldable Sections (Beta)</a><span>Beta: click a heading to fold its section, in the construction panels and in the game&#x27;s windows.</span></li>
+<li><a href="mods/which-mod.html">SJ Which Mod (Beta)</a><span>Beta: point at anything on the map or in a window and see which mod added it.</span></li>
+<li><a href="mods/world-names.html">SJ World Names</a><span>Town, street and people names from many countries, in new games and in the saves you already have.</span></li>
+</ul>
+</section>
+</main>
+<footer><p>Made by ScramJet. Found a bug or have an idea? <a href="https://github.com/scrmjt/sj-tf3-mods/issues">Tell me on GitHub</a> or in the mod's comments on mod.io.</p></footer>
+<script src="assets/site.js" defer></script>
 </body>
 </html>

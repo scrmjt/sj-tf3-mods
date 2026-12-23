@@ -1,11 +1,12 @@
 # SJ Mods for Transport Fever 3
 
-Bug reports, feature requests, translations, and the interactive feature showcase for ScramJet's "SJ" mods for Transport Fever 3.
+Bug reports, feature requests and translations for ScramJet's "SJ" mods for Transport Fever 3.
 
-**Interactive Showcase & Playbooks:** [scrmjt.github.io/sj-tf3-mods](https://scrmjt.github.io/sj-tf3-mods/)  
+**See what they do:** [scrmjt.github.io/sj-tf3-mods](https://scrmjt.github.io/sj-tf3-mods/)  
 **mod.io Collection:** [SJ TF3 Tweaks](https://mod.io/g/transportfever3/c/sj-tf3-tweaks)
 
-**The source code is not public yet.** This repository hosts the showcase site (`docs/`), issue tracking, feature requests, and community translations. The mods themselves are distributed on mod.io.
+**The source code is not public yet.** This repository is for talking about the mods: tracking issues, collecting ideas and
+taking translation fixes. `docs/` is the website. The mods themselves are on mod.io.
 
 | Mod | mod.io |
 |---|---|
