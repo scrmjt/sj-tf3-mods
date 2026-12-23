@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SJ Mods for Transport Fever 3 — Feature Showcase &amp; Playbooks</title>
+  <meta name="description" content="Explore ScramJet's 15 native-feel UI mods for Transport Fever 3: interactive gameplay playbooks, cross-mod combinations, full feature search, and annotated screenshots.">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="#top">
+        <span class="sj-mark">SJ</span>
+        <span>
+          <strong>SJ Mods</strong>
+          <small>Transport Fever 3</small>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#playbooks">Playbooks</a>
+        <a href="#synergies">Better Together</a>
+        <a href="#mods">All 15 Mods</a>
+        <a class="nav-cta" href="https://mod.io/g/transportfever3/c/sj-tf3-tweaks" target="_blank" rel="noopener">Get Collection ↗</a>
+        <button id="theme-toggle" class="icon-btn" type="button" title="Toggle light/dark theme" aria-label="Toggle theme">☀</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow">15 Live Mods · PC &amp; Console · 13 Languages</div>
+          <h1>Native-feel UI upgrades that click together as one suite.</h1>
+          <p class="lead">
+            Every SJ mod works cleanly on its own and is safe to add or remove anytime. Together, they remove window-hopping, clarify supply chains, tame late-game clutter, and keep your Transport Fever 3 saves fast.
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="https://mod.io/g/transportfever3/c/sj-tf3-tweaks" target="_blank" rel="noopener">Browse SJ Collection on mod.io ↗</a>
+            <a class="btn" href="#playbooks">Explore Gameplay Playbooks</a>
+            <a class="btn ghost" href="https://github.com/scrmjt/sj-tf3-mods/issues" target="_blank" rel="noopener">Report Bug / Request Feature</a>
+          </div>
+        </div>
+        <div class="hero-stats" id="hero-stats"></div>
+      </div>
+    </section>
+
+    <section id="playbooks" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Gameplay Playbooks — Real Scenarios &amp; Cross-Mod Combos</h2>
+            <p>Pick a common Transport Fever 3 situation and step through full-frame screenshots showing which features solve it and why they work better together.</p>
+          </div>
+        </div>
+
+        <div id="scenario-tabs" class="scenario-tabs" role="tablist" aria-label="Gameplay scenarios"></div>
+
+        <div class="playbook-card">
+          <div class="pb-header">
+            <div>
+              <span id="pb-badge" class="badge"></span>
+              <h3 id="pb-title"></h3>
+              <p id="pb-pitch"></p>
+            </div>
+            <div id="pb-combo" class="combo-chips"></div>
+          </div>
+
+          <div class="pb-stage">
+            <figure class="pb-figure">
+              <div class="pb-img-wrap" id="pb-img-wrap" title="Click to view full-screen">
+                <img id="pb-img" src="" alt="" loading="eager">
+                <span id="pb-mod-pill" class="img-pill"></span>
+                <span class="zoom-pill">🔍 Full screen</span>
+              </div>
+              <div class="pb-controls">
+                <button id="pb-prev" class="btn small" type="button">← Previous</button>
+                <span id="pb-counter" class="counter"></span>
+                <button id="pb-next" class="btn small" type="button">Next →</button>
+              </div>
+            </figure>
+
+            <div class="pb-details">
+              <div class="detail-top">
+                <div id="pb-kicker" class="kicker"></div>
+                <h4 id="pb-step-title"></h4>
+                <p id="pb-caption" class="caption-text"></p>
+              </div>
+              <div class="callout useful">
+                <strong>Where this is useful</strong>
+                <p id="pb-useful"></p>
+              </div>
+              <div class="callout tip">
+                <strong>Pro tip</strong>
+                <p id="pb-tip"></p>
+              </div>
+              <div class="detail-footer">
+                <button id="pb-open-mod" class="btn small" type="button">View all features of this mod →</button>
+              </div>
+            </div>
+          </div>
+
+          <div id="pb-timeline" class="pb-timeline" role="tablist" aria-label="Scenario steps"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="synergies" class="section alt-bg">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Better Together — Signature Combinations</h2>
+            <p>Each SJ mod is designed to detect and enhance the others automatically, with zero duplicate clutter.</p>
+          </div>
+        </div>
+        <div id="synergy-grid" class="synergy-grid"></div>
+      </div>
+    </section>
+
+    <section id="mods" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>All 15 Live Mods &amp; Full Feature Explorer</h2>
+            <p>Filter by area or search across every single feature (try <code>depot</code>, <code>worker</code>, <code>snooze</code>, <code>fold</code>, <code>running cost</code>, or <code>preset</code>).</p>
+          </div>
+          <div class="search-wrap">
+            <input id="feature-search" type="search" placeholder="Search 140+ features across all mods…" aria-label="Search features">
+            <span id="search-count" class="search-count"></span>
+          </div>
+        </div>
+
+        <div id="cat-filters" class="cat-filters"></div>
+
+        <div id="mod-drawer" class="mod-drawer" aria-live="polite"></div>
+
+        <div id="mod-grid" class="mod-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>SJ Mods for Transport Fever 3</strong> by ScramJet · Safe to add or remove anytime · 13 languages
+      </div>
+      <div class="footer-links">
+        <a href="https://mod.io/g/transportfever3/c/sj-tf3-tweaks" target="_blank" rel="noopener">mod.io Collection</a>
+        <a href="https://github.com/scrmjt/sj-tf3-mods" target="_blank" rel="noopener">GitHub Repo</a>
+        <a href="https://github.com/scrmjt/sj-tf3-mods/issues" target="_blank" rel="noopener">Bug Reports &amp; Ideas</a>
+        <a href="https://github.com/scrmjt/sj-tf3-mods/tree/main/translations" target="_blank" rel="noopener">Help Translate</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Full-screen Lightbox -->
+  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Screenshot viewer">
+    <div class="lb-backdrop" id="lb-backdrop"></div>
+    <div class="lb-content">
+      <button id="lb-close" class="lb-close" type="button" aria-label="Close">×</button>
+      <div class="lb-img-stage">
+        <button id="lb-prev" class="lb-arrow left" type="button" aria-label="Previous screenshot">‹</button>
+        <img id="lb-img" src="" alt="">
+        <button id="lb-next" class="lb-arrow right" type="button" aria-label="Next screenshot">›</button>
+      </div>
+      <div class="lb-caption">
+        <div class="lb-meta">
+          <span id="lb-badge" class="badge"></span>
+          <span id="lb-index" class="counter"></span>
+        </div>
+        <h4 id="lb-title"></h4>
+        <p id="lb-text"></p>
+        <p id="lb-useful" class="lb-useful"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,22 +1,29 @@
 # SJ Mods for Transport Fever 3
 
-Bug reports, feature requests and translations for ScramJet's "SJ" mods for Transport Fever 3.
+Bug reports, feature requests, translations, and the interactive feature showcase for ScramJet's "SJ" mods for Transport Fever 3.
 
-**The source code is not public yet.** This repository is only for talking about the mods: tracking issues, collecting ideas and
-taking translation fixes. The mods themselves are on mod.io.
+**Interactive Showcase & Playbooks:** [scrmjt.github.io/sj-tf3-mods](https://scrmjt.github.io/sj-tf3-mods/)  
+**mod.io Collection:** [SJ TF3 Tweaks](https://mod.io/g/transportfever3/c/sj-tf3-tweaks)
 
-Collection: [SJ TF3 Tweaks](https://mod.io/g/transportfever3/c/sj-tf3-tweaks)
+**The source code is not public yet.** This repository hosts the showcase site (`docs/`), issue tracking, feature requests, and community translations. The mods themselves are distributed on mod.io.
 
 | Mod | mod.io |
 |---|---|
 | SJ Overlays | [page](https://mod.io/g/transportfever3/m/sj-advanced-cargo-satisfaction-overlay) |
-| SJ Industry UI | [page](https://mod.io/g/transportfever3/m/sj-industry-window-10) |
-| SJ Line UI | [page](https://mod.io/g/transportfever3/m/sj-advanced-line-view-10) |
-| SJ Station UI | [page](https://mod.io/g/transportfever3/m/sj-ui-tweaks) |
-| SJ Warehouse UI | [page](https://mod.io/g/transportfever3/m/sj-advanced-warehouse-ui) |
-| SJ Options | [page](https://mod.io/g/transportfever3/m/sj-options-10) |
+| SJ Station UI | [page](https://mod.io/g/transportfever3/m/sj-station-ui) |
+| SJ Line Manager UI | [page](https://mod.io/g/transportfever3/m/sj-advanced-line-view-10) |
 | SJ Calendar Speed | [page](https://mod.io/g/transportfever3/m/sj-calendar-speed) |
+| SJ Warehouse UI | [page](https://mod.io/g/transportfever3/m/sj-advanced-warehouse-ui) |
+| SJ Industry UI | [page](https://mod.io/g/transportfever3/m/sj-industry-ui) |
 | SJ Game Start | [page](https://mod.io/g/transportfever3/m/sj-game-start-10) |
+| SJ Town UI | [page](https://mod.io/g/transportfever3/m/sj-town-ui) |
+| SJ Vehicle UI | [page](https://mod.io/g/transportfever3/m/sj-vehicle-ui) |
+| SJ Statistics UI | [page](https://mod.io/g/transportfever3/m/sj-statistics-ui-10) |
+| SJ Options | [page](https://mod.io/g/transportfever3/m/sj-options-10) |
+| SJ Notifications | [page](https://mod.io/g/transportfever3/m/sj-notifications) |
+| SJ Which Mod (Beta) | [page](https://mod.io/g/transportfever3/m/sj-which-mod) |
+| SJ Foldable Sections (Beta) | [page](https://mod.io/g/transportfever3/m/sj-foldable-sections) |
+| SJ World Names | [page](https://mod.io/g/transportfever3/m/sj-world-names) |
 
 ## Report a bug
 
