@@ -55,6 +55,8 @@ figure { margin: 0; }
 .shot { display: block; }
 .shot img { display: block; max-width: 100%; height: auto; border-radius: 3px; }
 .wide .shot img, .hero .shot img { width: 100%; }
+video.shot { max-width: 100%; height: auto; border-radius: 3px; }
+.wide video.shot { width: 100%; }
 .shots { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-start; }
 .wide .shots { display: grid; }
 .wide figcaption { display: grid; grid-template-columns: minmax(200px, 1fr) 3fr; gap: 4px 32px; margin-top: 18px; }

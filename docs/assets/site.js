@@ -1,5 +1,13 @@
 // Click a picture to see it full screen; the arrow keys go through the page. Without this file, a picture opens as its own page.
 (() => {
+  // A clip plays while it is on the screen; with animations off it stays a still with a play button.
+  const still = matchMedia('(prefers-reduced-motion: reduce)');
+  const seen = new IntersectionObserver((entries) => entries.forEach(({ target, isIntersecting }) => {
+    if (!isIntersecting) { target.dataset.held = target.paused && target.currentTime > 0 ? '1' : ''; target.pause(); }
+    else if (!still.matches && !target.dataset.held) target.play().catch(() => {});
+  }), { threshold: 0.4 });
+  document.querySelectorAll('video.shot').forEach((clip) => seen.observe(clip));
+
   const shots = [...document.querySelectorAll('a.shot')];
   const box = document.createElement('dialog');
   box.setAttribute('aria-label', 'Picture');
