@@ -65,7 +65,6 @@ video.shot { max-width: 100%; height: auto; border-radius: 3px; }
 .crop { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 18px 40px; align-items: center; background: var(--panel); border-radius: 3px; padding: clamp(16px, 3vw, 40px); }
 .crop .shots { justify-content: center; }
 .crop figcaption { display: grid; gap: 8px; }
-.crop .shot img { max-height: 720px; width: auto; }
 .from { font-size: 16px; color: var(--soft); }
 
 .mods, .features { padding-top: 112px; }
