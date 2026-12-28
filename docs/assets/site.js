@@ -8,6 +8,27 @@
   }), { threshold: 0.4 });
   document.querySelectorAll('video.shot').forEach((clip) => seen.observe(clip));
 
+  // A slider: drag, or use the arrow keys, to wipe between the game's window and the mod's.
+  document.querySelectorAll('.compare').forEach((pair) => {
+    const range = document.createElement('input');
+    range.type = 'range';
+    range.step = 0.1;
+    range.value = 50;
+    range.setAttribute('aria-label', 'Show more of the game\'s window or of the mod\'s');
+    const wipe = () => pair.style.setProperty('--at', `${range.value}%`);
+    range.addEventListener('input', wipe);
+    range.addEventListener('keydown', (event) => {
+      const step = { ArrowLeft: -5, ArrowDown: -5, ArrowRight: 5, ArrowUp: 5 }[event.key];
+      if (!step) return;
+      event.preventDefault();
+      range.valueAsNumber += step;
+      wipe();
+    });
+    ['Game', 'With the Mod'].forEach((text) => pair.append(Object.assign(document.createElement('b'), { textContent: text })));
+    pair.append(range);
+    pair.classList.add('live');
+  });
+
   const shots = [...document.querySelectorAll('a.shot')];
   const box = document.createElement('dialog');
   box.setAttribute('aria-label', 'Picture');
