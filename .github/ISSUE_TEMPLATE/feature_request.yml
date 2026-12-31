@@ -10,13 +10,24 @@ body:
       description: The mod the idea belongs to; pick the closest if it is a new one.
       options:
         - SJ Overlays
-        - SJ Industry UI
-        - SJ Line UI
         - SJ Station UI
-        - SJ Warehouse UI
-        - SJ Options
+        - SJ Line Manager UI
         - SJ Calendar Speed
+        - SJ Warehouse UI
+        - SJ Industry UI
         - SJ Game Start
+        - SJ Town UI
+        - SJ Vehicle UI
+        - SJ Statistics UI
+        - SJ Options
+        - SJ Notifications
+        - SJ Which Mod
+        - SJ Foldable Sections
+        - SJ World Names
+        - SJ Passenger Info
+        - SJ Terminals
+        - SJ Vehicle Store
+        - SJ Spending Tally
     validations:
       required: true
   - type: textarea
