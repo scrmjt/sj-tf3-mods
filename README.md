@@ -23,12 +23,12 @@ taking translation fixes. `docs/` is the website. The mods themselves are on mod
 | SJ Options | [page](https://mod.io/g/transportfever3/m/sj-options-10) |
 | SJ Notifications | [page](https://mod.io/g/transportfever3/m/sj-notifications) |
 | SJ Which Mod (Beta) | [page](https://mod.io/g/transportfever3/m/sj-which-mod) |
-| SJ Foldable Sections (Beta) | [page](https://mod.io/g/transportfever3/m/sj-foldable-sections) |
+| SJ Foldable Sections | [page](https://mod.io/g/transportfever3/m/sj-foldable-sections) |
 | SJ World Names | [page](https://mod.io/g/transportfever3/m/sj-world-names) |
-| SJ Passenger Info (Beta) | [page](https://mod.io/g/transportfever3/m/sj-passenger-info) |
-| SJ Terminals (Beta) | [page](https://mod.io/g/transportfever3/m/sj-terminals) |
+| SJ Passenger Info | [page](https://mod.io/g/transportfever3/m/sj-passenger-info) |
+| SJ Terminals | [page](https://mod.io/g/transportfever3/m/sj-terminals) |
 | SJ Vehicle Store (Beta) | [page](https://mod.io/g/transportfever3/m/sj-vehicle-store) |
-| SJ Spending Tally (Beta) | [page](https://mod.io/g/transportfever3/m/sj-spending-tally) |
+| SJ Spending Tally | [page](https://mod.io/g/transportfever3/m/sj-spending-tally) |
 
 ## Report a bug
 
